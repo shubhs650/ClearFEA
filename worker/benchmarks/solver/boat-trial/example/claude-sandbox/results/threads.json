@@ -1,0 +1,73 @@
+{
+  "description": "M2.11 solver benchmark, see README.md beside this file",
+  "runs": [
+    {
+      "targetElements": 12000,
+      "elements": 12065,
+      "nodes": 18866,
+      "dof": 56598,
+      "elementType": "C3D10",
+      "meshSizeMetres": 0.005896368539970369,
+      "meshSeconds": 0.4,
+      "solver": "PASTIX",
+      "build": "image-064ca94575ef",
+      "ccxVersion": "2.21",
+      "threads": 1,
+      "memoryLimitBytes": 14338287206,
+      "status": "ok",
+      "exitCode": 0,
+      "wallSeconds": 3.83,
+      "ccxReportedSeconds": 3.714794,
+      "cpuSeconds": 3.7,
+      "peakMemoryBytes": 642252800,
+      "errors": [],
+      "largestDisplacementMetres": 4.98878024609924e-06,
+      "largestVonMisesPascals": 19400901.826734938,
+      "displacementDifferenceToSpooles": null,
+      "vonMisesDifferenceToSpooles": null,
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01T11:25:07Z"
+    },
+    {
+      "targetElements": 12000,
+      "elements": 12065,
+      "nodes": 18866,
+      "dof": 56598,
+      "elementType": "C3D10",
+      "meshSizeMetres": 0.005896368539970369,
+      "meshSeconds": null,
+      "solver": "PASTIX",
+      "build": "image-064ca94575ef",
+      "ccxVersion": "2.21",
+      "threads": 2,
+      "memoryLimitBytes": 14338287206,
+      "status": "ok",
+      "exitCode": 0,
+      "wallSeconds": 3.84,
+      "ccxReportedSeconds": 3.677838,
+      "cpuSeconds": 3.71,
+      "peakMemoryBytes": 652603392,
+      "errors": [],
+      "largestDisplacementMetres": 4.98878024609924e-06,
+      "largestVonMisesPascals": 19400901.826734938,
+      "displacementDifferenceToSpooles": null,
+      "vonMisesDifferenceToSpooles": null,
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01T11:25:12Z"
+    }
+  ]
+}

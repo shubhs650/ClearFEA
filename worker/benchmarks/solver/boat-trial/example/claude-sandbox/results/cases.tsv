@@ -1,0 +1,16 @@
+startedAt	host	profile	case	outcome	seconds
+2026-12-01T11:24:47Z	claude-sandbox	smoke	static pastix 3000:2	ok	3
+2026-12-01T11:24:50Z	claude-sandbox	smoke	static iterative_cholesky 3000:2	ok	3
+2026-12-01T11:24:53Z	claude-sandbox	smoke	modal 10 3000:2	ok	4
+2026-12-01T11:24:57Z	claude-sandbox	smoke	mesh 100000:1	ok	5
+2026-12-01T11:25:02Z	claude-sandbox	smoke	threads 1 12000	ok	5
+2026-12-01T11:25:07Z	claude-sandbox	smoke	threads 2 12000	ok	5
+2026-12-01T11:25:12Z	claude-sandbox	smoke	variance 3000:2 1	ok	2
+2026-12-01T11:25:14Z	claude-sandbox	smoke	variance 3000:2 2	ok	3
+2026-12-01T11:25:17Z	claude-sandbox	smoke	pair alone 3000:2 100000:1	ok	4
+2026-12-01T11:25:21Z	claude-sandbox	smoke	pair two 3000:2 100000:1	ok	4
+2026-12-01T11:25:25Z	claude-sandbox	smoke	pair mesh-alone 3000:2 100000:1	ok	5
+2026-12-01T11:25:30Z	claude-sandbox	smoke	pair solve-mesh 3000:2 100000:1	ok	6
+2026-12-01T11:25:36Z	claude-sandbox	smoke	thin-mesh 40	ok	7
+2026-12-01T11:25:43Z	claude-sandbox	smoke	thin 40 pastix	ok	22
+2026-12-01T11:26:05Z	claude-sandbox	smoke	thin 40 iterative_cholesky 15	ok	17

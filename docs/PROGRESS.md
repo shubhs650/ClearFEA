@@ -268,6 +268,8 @@ Hand and user checks that Shubham will do once M15, M16 and M17 are done (his an
 
 ## Handoff notes
 
+> boat.dev trial kit (2026-12-01, ADR-147, asked for by Shubham; not a PLAN.md task): `infra/vps/benchmark.sh --profile ...`, `worker/benchmarks/solver/{trial,thin,compare}.py`, `infra/boat/coldstart.sh` and the runbook `docs/BOAT-TRIAL.md`. Nothing ran on boat.dev: Shubham runs the runbook. The smoke profile and its report are in `worker/benchmarks/solver/boat-trial/example/`; `test_committed_example_report_is_current` fails when `compare.py`'s output changes without that report being written again (`python3 worker/benchmarks/solver/compare.py --results worker/benchmarks/solver/boat-trial/example/claude-sandbox --out worker/benchmarks/solver/boat-trial/example/REPORT.md`). Surprises: the thin cylinder at half the wall (10 mm) is 1.43 million elements, so the meshes are 40 and 20 mm (his choice); iterative Cholesky needs 2,603 iterations on it at 40 mm, 14 times PaStiX's time. When his results come back: commit them under `boat-trial/`, run `compare.py`, and read its threshold section with him. Next free ADR 148.
+
 > Deploy from release tags (2026-10-31, ADR-146, asked for by Shubham): `deploy.yml` now deploys a release tag (`v*` pushed, or typed into a run started by hand from `main`) and refuses one not on `main`; merges into `main` only run the fast tier. The live site runs `v0.1.0-beta` (854944d) from a hand run after this change merged. To release again: publish a GitHub release with a new tag on `main` (DEPLOYMENT.md 7.1). If the `production` environment ever limits deployment branches, it needs a `v*` tag rule.
 
 > Close M17, part 2 (2026-10-27): the phase-end run on main f2f6b74 is green ([run 40546096304](https://github.com/shubhs650/ClearFEA/actions/runs/40546096304), full tier and E-01 to E-12), so M17 is closed and with it the closed beta redesign plan (M11 to M17). What is left is Shubham's: the checks under "After the plan" (a colleague's job on the VPS, a STEP file from his own CAD system, the relaunch with the colleagues invited back, and a look at the M17 screenshots `make e2e` writes), the name and trademark registers and branch protection under "Maintainer to-do", and the public beta, where anything that starts AWS machines needs a thorough review first. Next free ADR 146, next migration 0040.
@@ -628,6 +630,10 @@ Ideas that came up during work and are outside the current milestone. Do not bui
 - Widen the Run panel's reaction and balance values: on a 1440-pixel window they wrap a few characters to a line (found in M9.3, see the guide's reactions screenshot).
 
 ## Log
+
+### 2026-12-01
+
+- boat.dev trial kit (ADR-147): benchmark profiles that run on any Ubuntu host with Docker, a thin-walled cylinder with a nozzle, a cold-start script for the boat CLI, `compare.py` and the runbook `docs/BOAT-TRIAL.md`; the smoke profile ran in the sandbox (15 of 15 cases in 87 s). Learned: boat.dev's trial cannot save snapshots, so each sandbox builds the worker image (6 minutes on 4 cores); thin walls make CalculiX's iterative Cholesky slow (2,603 iterations at 40 mm).
 
 ### 2026-10-31
 

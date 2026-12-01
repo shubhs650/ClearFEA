@@ -1,0 +1,209 @@
+{
+  "description": "smoke rows (trial.py)",
+  "runs": [
+    {
+      "host": "claude-sandbox",
+      "profile": "smoke",
+      "case": "alone",
+      "role": "solve",
+      "index": null,
+      "session": "",
+      "kind": "solve",
+      "solver": "pastix",
+      "targetElements": 3000,
+      "order": 2,
+      "elements": 3356,
+      "nodes": 5693,
+      "wallSeconds": 0.81,
+      "jobSeconds": 0.99,
+      "windowSeconds": 1.05,
+      "cpuSeconds": 1.04,
+      "stealShare": 0.0095,
+      "startedAt": "2026-12-01T11:25:20Z",
+      "hourUtc": 11,
+      "peakMemoryBytes": 222543872,
+      "containerPeakMemoryBytes": null,
+      "cpusAllowed": [
+        0
+      ],
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      }
+    },
+    {
+      "host": "claude-sandbox",
+      "profile": "smoke",
+      "case": "two",
+      "role": "solve-b",
+      "index": null,
+      "session": "",
+      "kind": "solve",
+      "solver": "pastix",
+      "targetElements": 3000,
+      "order": 2,
+      "elements": 3356,
+      "nodes": 5693,
+      "wallSeconds": 0.71,
+      "jobSeconds": 0.88,
+      "windowSeconds": 0.95,
+      "cpuSeconds": 0.94,
+      "stealShare": 0.0,
+      "startedAt": "2026-12-01T11:25:23Z",
+      "hourUtc": 11,
+      "peakMemoryBytes": 222740480,
+      "containerPeakMemoryBytes": null,
+      "cpusAllowed": [
+        1
+      ],
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      }
+    },
+    {
+      "host": "claude-sandbox",
+      "profile": "smoke",
+      "case": "two",
+      "role": "solve-a",
+      "index": null,
+      "session": "",
+      "kind": "solve",
+      "solver": "pastix",
+      "targetElements": 3000,
+      "order": 2,
+      "elements": 3356,
+      "nodes": 5693,
+      "wallSeconds": 0.77,
+      "jobSeconds": 0.95,
+      "windowSeconds": 1.02,
+      "cpuSeconds": 1.0,
+      "stealShare": 0.0098,
+      "startedAt": "2026-12-01T11:25:23Z",
+      "hourUtc": 11,
+      "peakMemoryBytes": 222961664,
+      "containerPeakMemoryBytes": null,
+      "cpusAllowed": [
+        0
+      ],
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      }
+    },
+    {
+      "host": "claude-sandbox",
+      "profile": "smoke",
+      "case": "mesh-alone",
+      "role": "mesh",
+      "index": null,
+      "session": "",
+      "kind": "mesh",
+      "solver": null,
+      "targetElements": 100000,
+      "order": 1,
+      "elements": 97439,
+      "nodes": 18546,
+      "wallSeconds": 2.66,
+      "jobSeconds": 2.66,
+      "windowSeconds": 2.82,
+      "cpuSeconds": 2.79,
+      "stealShare": 0.0107,
+      "startedAt": "2026-12-01T11:25:27Z",
+      "hourUtc": 11,
+      "peakMemoryBytes": 141697024,
+      "containerPeakMemoryBytes": null,
+      "cpusAllowed": [
+        1
+      ],
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      }
+    },
+    {
+      "host": "claude-sandbox",
+      "profile": "smoke",
+      "case": "solve-mesh",
+      "role": "solve-a",
+      "index": null,
+      "session": "",
+      "kind": "solve",
+      "solver": "pastix",
+      "targetElements": 3000,
+      "order": 2,
+      "elements": 3356,
+      "nodes": 5693,
+      "wallSeconds": 0.94,
+      "jobSeconds": 1.13,
+      "windowSeconds": 1.19,
+      "cpuSeconds": 1.13,
+      "stealShare": 0.0339,
+      "startedAt": "2026-12-01T11:25:33Z",
+      "hourUtc": 11,
+      "peakMemoryBytes": 222470144,
+      "containerPeakMemoryBytes": null,
+      "cpusAllowed": [
+        0
+      ],
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      }
+    },
+    {
+      "host": "claude-sandbox",
+      "profile": "smoke",
+      "case": "solve-mesh",
+      "role": "mesh",
+      "index": null,
+      "session": "",
+      "kind": "mesh",
+      "solver": null,
+      "targetElements": 100000,
+      "order": 1,
+      "elements": 97439,
+      "nodes": 18546,
+      "wallSeconds": 3.14,
+      "jobSeconds": 3.14,
+      "windowSeconds": 3.14,
+      "cpuSeconds": 3.13,
+      "stealShare": 0.0064,
+      "startedAt": "2026-12-01T11:25:33Z",
+      "hourUtc": 11,
+      "peakMemoryBytes": 140734464,
+      "containerPeakMemoryBytes": null,
+      "cpusAllowed": [
+        1
+      ],
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "description": "boat.dev trial (2026-12-01): a thin-walled model beside the block, to see whether the iterative",
+  "runs": [
+    {
+      "kind": "mesh",
+      "sizeMetres": 0.04,
+      "elements": 60491,
+      "nodes": 119300,
+      "meshSeconds": 5.98,
+      "peakMemoryBytes": 228872192,
+      "containerPeakMemoryBytes": null,
+      "host": "claude-sandbox",
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01T11:25:37Z"
+    },
+    {
+      "kind": "solve",
+      "sizeMetres": 0.04,
+      "solver": "pastix",
+      "elements": 60491,
+      "nodes": 119300,
+      "status": "ok",
+      "exitCode": 0,
+      "timeLimitSeconds": null,
+      "stepSeconds": {
+        "readMesh": 0.12,
+        "deck": 0.8,
+        "writeDeck": 0.01,
+        "solver": 19.7
+      },
+      "jobSeconds": 20.63,
+      "solverSeconds": 19.7,
+      "cpuSeconds": 19.42,
+      "peakMemoryBytes": 2624749568,
+      "containerPeakMemoryBytes": null,
+      "iterations": null,
+      "converged": true,
+      "largestDisplacementMetres": 0.0006837158838933026,
+      "largestVonMisesPascals": 187274354.109842,
+      "errors": [],
+      "timeLimitBasis": null,
+      "displacementDifferenceToPastix": 0.0,
+      "vonMisesDifferenceToPastix": 0.0,
+      "host": "claude-sandbox",
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01T11:25:44Z"
+    },
+    {
+      "kind": "solve",
+      "sizeMetres": 0.04,
+      "solver": "iterative_cholesky",
+      "elements": 60491,
+      "nodes": 119300,
+      "status": "time_limit",
+      "exitCode": null,
+      "timeLimitSeconds": 15.0,
+      "stepSeconds": {
+        "readMesh": 0.1,
+        "deck": 0.6,
+        "writeDeck": 0.01,
+        "solver": 15.15
+      },
+      "jobSeconds": 15.86,
+      "solverSeconds": 15.15,
+      "cpuSeconds": 14.88,
+      "peakMemoryBytes": 437448704,
+      "containerPeakMemoryBytes": null,
+      "iterations": null,
+      "converged": false,
+      "largestDisplacementMetres": null,
+      "largestVonMisesPascals": null,
+      "errors": [],
+      "timeLimitBasis": "fixed",
+      "displacementDifferenceToPastix": null,
+      "vonMisesDifferenceToPastix": null,
+      "host": "claude-sandbox",
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01T11:26:06Z"
+    }
+  ]
+}

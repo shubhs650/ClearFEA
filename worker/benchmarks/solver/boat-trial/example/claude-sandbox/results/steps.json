@@ -1,0 +1,94 @@
+{
+  "description": "Job-step benchmark (ADR-049, ADR-063). How it is measured: steps.py.",
+  "runs": [
+    {
+      "targetElements": 3000,
+      "order": 2,
+      "solver": "iterative_cholesky",
+      "elements": 3356,
+      "nodes": 5693,
+      "stepSeconds": {
+        "readMesh": 0.0,
+        "deck": 0.03,
+        "writeDeck": 0.0,
+        "solver": 0.77,
+        "readResults": 0.14,
+        "viewerFiles": 0.04
+      },
+      "jobSeconds": 0.98,
+      "peakMemoryBytes": 115941376,
+      "containerPeakMemoryBytes": null,
+      "frdBytes": 2145116,
+      "ccxVersion": "2.21",
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01"
+    },
+    {
+      "targetElements": 3000,
+      "order": 2,
+      "solver": "pastix",
+      "elements": 3356,
+      "nodes": 5693,
+      "stepSeconds": {
+        "readMesh": 0.0,
+        "deck": 0.04,
+        "writeDeck": 0.0,
+        "solver": 0.81,
+        "readResults": 0.13,
+        "viewerFiles": 0.06
+      },
+      "jobSeconds": 1.04,
+      "peakMemoryBytes": 223395840,
+      "containerPeakMemoryBytes": null,
+      "frdBytes": 2145116,
+      "ccxVersion": "2.21",
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01"
+    },
+    {
+      "targetElements": 3000,
+      "order": 2,
+      "solver": "spooles",
+      "analysis": "modal",
+      "modes": 10,
+      "elements": 3356,
+      "nodes": 5693,
+      "stepSeconds": {
+        "readMesh": 0.0,
+        "deck": 0.03,
+        "writeDeck": 0.0,
+        "solver": 2.48,
+        "readResults": 0.17,
+        "viewerFiles": 0.02
+      },
+      "jobSeconds": 2.7,
+      "peakMemoryBytes": 174579712,
+      "containerPeakMemoryBytes": null,
+      "frdBytes": 3585206,
+      "ccxVersion": "2.21",
+      "machine": {
+        "cores": 4,
+        "cpusAllowed": 1,
+        "ramBytes": 16868573184,
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "kernel": "6.18.44-fc-v1045",
+        "memoryLimitBytes": null
+      },
+      "date": "2026-12-01"
+    }
+  ]
+}

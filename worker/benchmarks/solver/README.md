@@ -28,6 +28,10 @@ Since M12.6 a row also has `containerPeakMemoryBytes`, the container's peak (cgr
 
 `mesh.py` measures the light lane: the mesh job's `mesh_geometry` on the block at a target element count and order, in a fresh process, with its wall time and peak memory, up to the finest mesh the mesher makes (the 2,000,000 target, as in `bench.py`). On the VPS it runs on the light lane's CPU with the solve lane's memory as room, so a mesh that needs more than the light lane has shows how much it needs.
 
+## boat.dev trial (2026-12-01, ADR-147)
+
+`infra/vps/benchmark.sh --profile NAME` runs the same scripts on any Ubuntu host with Docker (a boat.dev sandbox, or contabo-1 beside the live manager) without `manager.env`: profiles `smoke`, `speed`, `threads`, `pair`, `variance`, `thin-coarse` and `thin`, each a case list with its CPU set and memory limit. `trial.py` times a repeated or paired job with its CPU seconds and steal share; `thin.py` is a thin-walled cylinder with a nozzle (meshed at 40 and 20 mm), solved with PaStiX, iterative Cholesky and SPOOLES; `compare.py` writes `boat-trial/REPORT.md` against this folder's contabo-1 rows. How to run it all: `docs/BOAT-TRIAL.md`. The smoke profile as run in Claude's sandbox, with its report, is in `boat-trial/example/`.
+
 ## The model
 
 A steel block, 100 × 100 × 50 mm (E 200 GPa, ν 0.3), held on the x = 0 face and pressed with 10 MPa on the x = 100 mm face; second-order tetrahedra (C3D10). A stocky block is the hard case for a direct solver: its matrix fills in about as much as any part of that size. Slender parts of the same element count need less time and memory from SPOOLES; the iterative solvers care less about shape.
